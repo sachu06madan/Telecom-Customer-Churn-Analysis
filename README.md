@@ -1,2 +1,5 @@
 # Telecom-Customer-Churn-Analysis
-My first data analytics project showcasing telecom customer churn analysis using Python, SQL and Power BI
+My first data analytics project showcasing telecom customer churn analysis using Python, SQL and Power BI.
+This project studies why customers leave a telecom company, using the Telco Customer Churn dataset of 7,043 customers and 21 features, of whom about 26.5% churned. The SQL file (Telecom_Churn_Project-1_1.sql) answers ten business questions, such as the overall churn rate, which contract type and payment method lose the most customers, and how tenure and monthly charges relate to churn. The Jupyter notebook (DPP_CE-4__1_.ipynb) covers the data preparation steps: checking for missing values, duplicates and outliers, fixing data types, encoding categorical columns, and basic charts. 
+
+The results are presented in a Power BI dashboard, exported as churn_dashboard.pdf, with KPI cards and charts for churn by contract type, internet service, payment method, tenure group and customer segment. To reproduce the work, download the dataset from Kaggle, load it into a PostgreSQL table named telco_churn to run the SQL queries, update the file path in the notebook before running it, and use the same CSV as the data source in Power BI.
